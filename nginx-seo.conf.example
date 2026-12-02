@@ -1,0 +1,25 @@
+# Example production additions for xanderheredia.com
+# Merge into the existing Nginx server block; do not use as a standalone config.
+
+# Consolidate duplicate home URL.
+location = /index.html {
+    return 301 https://xanderheredia.com/;
+}
+
+# Long cache lifetime for versioned/static assets.
+location ~* \.(?:css|js|jpg|jpeg|png|webp|avif|svg|ico|woff2)$ {
+    expires 30d;
+    add_header Cache-Control "public, max-age=2592000, stale-while-revalidate=86400";
+}
+
+# Keep HTML fresh.
+location ~* \.html$ {
+    expires -1;
+    add_header Cache-Control "no-cache";
+}
+
+# Compression.
+gzip on;
+gzip_vary on;
+gzip_min_length 1024;
+gzip_types text/plain text/css application/javascript application/json application/xml image/svg+xml;
