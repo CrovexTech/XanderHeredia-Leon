@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://xanderheredia.com/</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/seo/xander-heredia-profile-16x9.jpg</image:loc>
+      <image:caption>Xander Heredia modeling portfolio</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/photos/xander-30.jpg</image:loc>
+      <image:caption>Xander Heredia professional model headshot</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xanderheredia.com/portfolio.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/01-headshot.jpg</image:loc>
+      <image:caption>Professional headshot of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/02-bw-beauty.jpg</image:loc>
+      <image:caption>Black and white beauty portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/03-profile.jpg</image:loc>
+      <image:caption>Profile portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/04-beauty.jpg</image:loc>
+      <image:caption>Beauty portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/05-location.jpg</image:loc>
+      <image:caption>Location modeling portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/06-editorial.jpg</image:loc>
+      <image:caption>Editorial modeling portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/07-fashion.jpg</image:loc>
+      <image:caption>Fashion modeling portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/08-commercial.jpg</image:loc>
+      <image:caption>Commercial modeling portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/09-portrait.jpg</image:loc>
+      <image:caption>Professional portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/10-experimental.jpg</image:loc>
+      <image:caption>Experimental editorial portrait of Xander Heredia</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xanderheredia.com/about.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/09-portrait.jpg</image:loc>
+      <image:caption>Xander Heredia professional modeling portrait</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/07-fashion.jpg</image:loc>
+      <image:caption>Fashion modeling portrait of Xander Heredia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/portfolio-full/02-bw-beauty.jpg</image:loc>
+      <image:caption>Black and white beauty portrait of Xander Heredia</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xanderheredia.com/social.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/photos/xander-30.jpg</image:loc>
+      <image:caption>Xander Heredia professional model headshot</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xanderheredia.com/contact.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://xanderheredia.com/assets/seo/xander-heredia-og.jpg</image:loc>
+      <image:caption>Xander Heredia modeling bookings and contact</image:caption>
+    </image:image>
+  </url>
+</urlset>
